@@ -168,3 +168,6 @@ vid
 logs
 sessions
 /.idea
+# The web app's source lives under src/lib (the Python "lib/" ignore above does not apply).
+!mix/src/lib/
+!mix/src/lib/**

@@ -110,6 +110,8 @@
 			<a href="/submissions" class="btn btn-ghost btn-sm rounded-full">My submissions</a>
 		{/if}
 
+		<a href="/network" class="btn btn-ghost btn-sm rounded-full">Network</a>
+
 		<a href="/favorites" class="btn btn-ghost btn-sm rounded-full">
 			Favorites
 			{#if favoritesCount > 0}

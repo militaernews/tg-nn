@@ -33,3 +33,17 @@ in the deployment environment, not in Git.
 
 `brand/` holds the generated logo/social images plus the GIMP masters (`*.xcf`) and `nyxnews.csv`
 from the original artwork. The PNG/SVG files are the web assets; the XCF files are masters.
+
+## Citation network
+
+The Newsmix web app (`mix/`) has a `/network` page: a bubble chart of channels where links mean one
+channel mentioned another in a collected post. Bubble size follows a toggle (times cited, times
+citing, post count, rating); click a bubble to open its channel page.
+
+The data lives in two materialized views in the shared `nn` database, defined in
+`mix/drizzle/0001_citation_graph.sql`. Refresh them after new posts arrive:
+
+```sh
+REFRESH MATERIALIZED VIEW CONCURRENTLY citation_edges;
+REFRESH MATERIALIZED VIEW CONCURRENTLY channel_stats;
+```
