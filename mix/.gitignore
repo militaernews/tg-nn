@@ -1,0 +1,7 @@
+/node_modules
+/build
+.svelte-kit/generated
+.svelte-kit/output
+.svelte-kit/vercel-tmp
+.vercel
+.env

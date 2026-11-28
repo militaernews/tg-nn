@@ -35,4 +35,28 @@
     - 'Близький Схід українською\n<a href="https://t.me/MiddleEastinUkrainian">https://t.me/MiddleEastinUkrainian</a>'
   username: milinua
   bias: 🇺🇦
-  api_id: 24020245
+  api_id: 24020245-1001634835256:
+  channel_name: 'F T D'
+  username: 'FTD666'
+  bias: 🇷🇺
+  api_id: 23847013
+-1001716488829:
+  channel_name: 'Николаевская Народная Республика'
+  username: 'NNR_BU'
+  bias: 🇷🇺
+  api_id: 23847013
+-1001328348597:
+  channel_name: 'RF 200'
+  username: 'rf200_nooow'
+  bias: 🇷🇺
+  api_id: 23847013
+-1001752194298:
+  channel_name: 'INVASION'
+  username: 'inslandd'
+  bias: 🇷🇺
+  api_id: 23847013
+-1001599966021:
+  channel_name: 'Moscow calling'
+  username: 'm0sc0wcalling'
+  bias: 🇷🇺
+  api_id: 23847013
